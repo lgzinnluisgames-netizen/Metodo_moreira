@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Método Moreira</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f2f2f2;
+      font-family: Arial, sans-serif;
+    }
+
+    .btn {
+      background: #111;
+      color: #fff;
+      padding: 40px 70px;
+      border-radius: 18px;
+      font-size: 28px;
+      text-decoration: none;
+      display: inline-block;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #333;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <a class="btn" href="https://www.roblox.com/share?code=9a60f94a59297a4cbc01d154fa0b908f&type=Server" target="_blank">
+    Método Moreira
+  </a>
+</body>
+</html>
